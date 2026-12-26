@@ -1,0 +1,26 @@
+# AI Mentor & Local Study Files (NEVER push to GitHub)
+AGENTS.md
+.agent/
+LEARNING_LOG.md
+PROBLEM_STATEMENT.md
+learning_guide.md
+
+# Environment & Local Secrets
+.env
+.env.local
+.env*.local
+
+# Dependencies
+node_modules/
+
+# Next.js Build Outputs
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
